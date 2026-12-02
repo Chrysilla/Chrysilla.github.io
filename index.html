@@ -1,0 +1,127 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Chrysilla Rodrigues</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Chrysilla Rodrigues: software engineer at Netflix, inventor, baker. From Goa, India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+/* An inventor's notebook: graph paper, ink-blue text, handwritten margin notes and line doodles. */
+:root{color-scheme:light dark;--bg:light-dark(#fdfdfb,#10141c);--grid:light-dark(#e9eef6,#1a2130);--ink:light-dark(#15203a,#e6eaf2);--muted:light-dark(#5d6880,#98a3b8);--link:light-dark(#1f47c4,#8fb0ff);--note:light-dark(#e2553a,#ff8a6e);--rule:light-dark(#d5dceb,#283247)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+main{max-width:760px;margin:0 auto;padding-block:clamp(40px,8vw,96px) 48px;padding-left:max(6vw,16px,env(safe-area-inset-left,0px));padding-right:max(6vw,16px,env(safe-area-inset-right,0px))}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+.hand{font-family:Caveat,cursive;font-weight:600;color:var(--note)}
+header{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin-bottom:28px}
+.cookie{width:72px;height:72px;cursor:pointer;transition:transform .5s}
+.cookie:hover{transform:rotate(-20deg)}
+h1{font-size:clamp(30px,5vw,40px);line-height:1.05;letter-spacing:-.02em;font-weight:600;margin:0}
+header .hand{font-size:22px;margin-top:4px;display:block}
+p{margin:0 0 14px;max-width:60ch}
+.contact{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:24px 0 8px}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1.5px solid var(--ink);border-radius:999px;color:var(--ink);text-decoration:none;font:500 15px "DM Sans",sans-serif;background:var(--bg);cursor:pointer}
+.pill:hover{background:var(--ink);color:var(--bg)}
+.pill svg{width:16px;height:16px;fill:currentColor}
+#copied{font-size:20px}
+section{display:grid;grid-template-columns:150px minmax(0,1fr);align-items:start;gap:8px 24px;padding-top:28px;margin-top:28px;border-top:1.5px dashed var(--rule)}
+section h2{margin:0;font:600 26px/1.1 Caveat,cursive;color:var(--note);display:flex;align-items:center;gap:8px}
+section h2 svg{width:26px;height:26px;flex:none;stroke:var(--note);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ul{list-style:none;margin:0;padding:0}
+li{padding:4px 0}
+li .line{color:var(--muted)}
+details summary{cursor:pointer;list-style:none;padding-left:1.2em;text-indent:-1.2em}
+details summary::-webkit-details-marker{display:none}
+details summary .plus{display:inline-block;width:1.2em;color:var(--note);font-weight:600;transition:transform .2s}
+details[open] summary .plus{transform:rotate(45deg)}
+details .more{color:var(--muted);font-size:15px;padding:4px 0 6px 1.2em}
+.noplus{padding-left:1.2em}
+footer{margin-top:48px;font-size:22px}
+@media(max-width:600px){section{grid-template-columns:minmax(0,1fr)}header{grid-template-columns:minmax(0,1fr)}.cookie{width:56px;height:56px}}
+@media(prefers-reduced-motion:reduce){.cookie,details summary .plus{transition:none}}
+</style>
+
+<main>
+  <header>
+    <svg class="cookie" id="cookie" viewBox="0 0 80 80" role="button" aria-label="Take a bite">
+      <defs><mask id="bites"><rect width="80" height="80" fill="#fff"/><g id="bitegroup"></g></mask></defs>
+      <g mask="url(#bites)">
+        <circle cx="40" cy="40" r="34" fill="#d99a4e" stroke="#8a5a24" stroke-width="2"/>
+        <circle cx="40" cy="40" r="28" fill="none" stroke="#e9b673" stroke-width="2" stroke-dasharray="3 7"/>
+        <g fill="#4a2c12"><ellipse cx="28" cy="30" rx="4" ry="3"/><ellipse cx="50" cy="26" rx="3.5" ry="2.6"/><ellipse cx="42" cy="44" rx="4" ry="3"/><ellipse cx="25" cy="50" rx="3" ry="2.4"/><ellipse cx="55" cy="50" rx="4" ry="3"/><ellipse cx="40" cy="60" rx="3" ry="2.2"/></g>
+        <g fill="#f3d9a6"><circle cx="34" cy="37" r="1.4"/><circle cx="58" cy="38" r="1.4"/><circle cx="32" cy="58" r="1.4"/></g>
+      </g>
+    </svg>
+    <div>
+      <h1>Chrysilla Rodrigues</h1>
+      <span class="hand">engineer, inventor, cookie experimenter</span>
+    </div>
+  </header>
+
+  <p>I'm a software engineer at <a href="https://www.netflix.com" target="_blank">Netflix</a>. I grew up in Goa, India, and I'm always sketching the next invention. Lately I'm most interested in building physical systems that collect data to train and improve AI models.</p>
+
+  <div class="contact">
+    <button class="pill" id="email" type="button" title="Copy email">
+      <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3-8-5.3zM5.6 7l6.4 4.2L18.4 7H5.6z"/></svg>
+      chrysillarodrigues@gmail.com
+    </button>
+    <a class="pill" href="https://github.com/Chrysilla" target="_blank"><svg viewBox="0 0 24 24"><path d="M12 .5A11.5 11.5 0 0 0 8.4 22.9c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+    <a class="pill" href="https://www.linkedin.com/in/chrysiila" target="_blank"><svg viewBox="0 0 24 24"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5S12.7 13 12.7 14.3V19h-3V9.5h2.8v1.3h.1c.4-.7 1.4-1.5 2.8-1.5 3 0 3.6 2 3.6 4.6V19z"/></svg>LinkedIn</a>
+    <a class="pill" href="https://x.com/chrysilla04" target="_blank"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z"/></svg>X</a>
+    <span class="hand" id="copied" aria-live="polite"></span>
+  </div>
+
+  <section>
+    <h2><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>Projects</h2>
+    <ul id="projects"></ul>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 20.5A2.5 2.5 0 0 0 6.5 21H20"/></svg>Reading</h2>
+    <p style="margin:0"><a href="reading.html">See what I'm reading &rarr;</a></p>
+  </section>
+
+  <section>
+    <h2><svg viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg>Writing</h2>
+    <p style="margin:0"><a href="writing.html">Read my musings &rarr;</a></p>
+  </section>
+
+  <footer class="hand">Thanks for stopping by. Click the cookie.</footer>
+</main>
+
+<script>
+{
+  // Edit these lists. Each item: name, link (optional), line, info (optional, shown when expanded).
+  const data = {
+    projects: [
+      {name: "Ivy Health", link: "https://www.getivyhealth.com/", line: "doctor-led PCOS care for women in India", info: "Supervised, ongoing programs that combine diagnostic testing, specialist consultations, personalized nutrition and lifestyle plans, and monthly progress tracking, with chat support between visits. Now piloting in Bangalore."},
+      {name: "Bread and Bounty", line: "founded during the pandemic to distribute essentials to migrant labourers"}
+    ]
+  };
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+  const label = it => it.link ? `<a href="${esc(it.link)}" target="_blank">${esc(it.name)}</a>` : esc(it.name);
+  const row = it => it.info
+    ? `<li><details><summary><span class="plus">+</span>${label(it)} <span class="line">— ${esc(it.line)}</span></summary><div class="more">${esc(it.info)}</div></details></li>`
+    : `<li class="noplus">${label(it)} <span class="line">— ${esc(it.line)}</span></li>`;
+  for (const key in data) document.getElementById(key).innerHTML = data[key].map(row).join("");
+
+  const note = document.getElementById("copied");
+  document.getElementById("email").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText("chrysillarodrigues@gmail.com"); note.textContent = "copied!"; }
+    catch (e) { note.textContent = "select the address to copy it"; }
+    setTimeout(() => note.textContent = "", 2200);
+  });
+
+  // Each click takes a bite; after five, a fresh cookie comes out of the oven.
+  const bites = [[74,22],[62,74],[8,30],[30,78],[78,52]];
+  let n = 0;
+  const g = document.getElementById("bitegroup");
+  document.getElementById("cookie").addEventListener("click", () => {
+    if (n >= bites.length) { g.innerHTML = ""; n = 0; return; }
+    const [x, y] = bites[n++];
+    g.insertAdjacentHTML("beforeend", `<circle cx="${x}" cy="${y}" r="13" fill="#000"/><circle cx="${x + (x > 40 ? -9 : 9)}" cy="${y + (y > 40 ? -6 : 6)}" r="6" fill="#000"/>`);
+  });
+}
+</script>
